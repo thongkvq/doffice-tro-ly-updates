@@ -1,0 +1,13 @@
+{
+  "version": "0.15.0",
+  "url": "https://github.com/thongkvq/doffice-tro-ly-updates/releases/download/v0.15.0/D-Office-Tro-ly-0.15.0.zip",
+  "notes": [
+    "Cảnh báo công văn đăng ký công tác mới bằng thông báo Windows, chạy nền",
+    "Giữ phiên D-Office sống, không còn bị đăng xuất sau 10-15 phút",
+    "Tự kiểm tra và tải bản mới ngay trong tiện ích",
+    "Không tải lại trang D-Office khi đang có nội dung gõ dở"
+  ],
+  "date": "2026-12-12",
+  "sha256": "048b8b846ab372689d181ac8578b906f869a90238c91a7799e532f9c15b7bf7a",
+  "size": 659177
+}
