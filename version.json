@@ -1,10 +1,11 @@
 {
-  "version": "0.17.0",
-  "url": "https://github.com/thongkvq/doffice-tro-ly-updates/releases/download/v0.17.0/D-Office-Tro-ly-0.17.0.zip",
+  "version": "0.17.1",
+  "url": "https://github.com/thongkvq/doffice-tro-ly-updates/releases/download/v0.17.1/D-Office-Tro-ly-0.17.1.zip",
   "notes": [
-    "Cầu nối với app KHCT-DHCS: văn bản đã có trong kho/NAS thì không gọi AI, không báo, không gửi trùng; trang làm việc hiện nhãn đã có trong kho KHCT. Nhập mã kết nối trong Cài đặt."
+    "Mở một văn bản chưa đọc trong tiện ích thì D-Office cũng ghi là đã đọc (chấm xanh tắt ở cả hai nơi).",
+    "Chạy ổn định nhiều ngày: mọi lệnh gọi D-Office có giới hạn thời gian, không mở trùng tab D-Office, tự dọn dữ liệu cũ, lỗi bất ngờ hiện trong Cài đặt."
   ],
   "date": "2026-12-12",
-  "sha256": "bfd49b7e2bf41d845603ceacc275db2c5f352ec549418361be350c0563a9bc10",
-  "size": 678851
+  "sha256": "b615d25dae0f9e0fe66fbade280fe582ce2dfe6986c73635e1c813be9332b98f",
+  "size": 690460
 }
