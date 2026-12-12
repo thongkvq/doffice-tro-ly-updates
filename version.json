@@ -1,11 +1,10 @@
 {
-  "version": "0.16.0",
-  "url": "https://github.com/thongkvq/doffice-tro-ly-updates/releases/download/v0.16.0/D-Office-Tro-ly-0.16.0.zip",
+  "version": "0.16.1",
+  "url": "https://github.com/thongkvq/doffice-tro-ly-updates/releases/download/v0.16.1/D-Office-Tro-ly-0.16.1.zip",
   "notes": [
-    "Gửi công văn đăng ký công tác sang app KHCT-DHCS qua thư mục Tải xuống\\KHCT-Inbox (bật trong Cài đặt)",
-    "Nút Gửi sang KHCT trong trang làm việc, nhãn Đã gửi KHCT"
+    "Chỉ gửi file PDF sang KHCT-DHCS; file Word, Excel bỏ qua, không tải về"
   ],
   "date": "2026-12-12",
-  "sha256": "c35f513bae5bfe068517eeb3b235e940796d813fa83c330a21593dc997ef721c",
-  "size": 670694
+  "sha256": "59161419d77247c6a5c097696174fb31f9e08f88d46a24915b6cee5a00887a7e",
+  "size": 670898
 }
