@@ -1,10 +1,10 @@
 {
-  "version": "0.16.1",
-  "url": "https://github.com/thongkvq/doffice-tro-ly-updates/releases/download/v0.16.1/D-Office-Tro-ly-0.16.1.zip",
+  "version": "0.17.0",
+  "url": "https://github.com/thongkvq/doffice-tro-ly-updates/releases/download/v0.17.0/D-Office-Tro-ly-0.17.0.zip",
   "notes": [
-    "Chỉ gửi file PDF sang KHCT-DHCS; file Word, Excel bỏ qua, không tải về"
+    "Cầu nối với app KHCT-DHCS: văn bản đã có trong kho/NAS thì không gọi AI, không báo, không gửi trùng; trang làm việc hiện nhãn đã có trong kho KHCT. Nhập mã kết nối trong Cài đặt."
   ],
   "date": "2026-12-12",
-  "sha256": "59161419d77247c6a5c097696174fb31f9e08f88d46a24915b6cee5a00887a7e",
-  "size": 670898
+  "sha256": "bfd49b7e2bf41d845603ceacc275db2c5f352ec549418361be350c0563a9bc10",
+  "size": 678851
 }
