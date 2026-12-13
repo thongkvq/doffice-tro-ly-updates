@@ -1,11 +1,10 @@
 {
-  "version": "0.17.1",
-  "url": "https://github.com/thongkvq/doffice-tro-ly-updates/releases/download/v0.17.1/D-Office-Tro-ly-0.17.1.zip",
+  "version": "0.18.0",
+  "url": "https://github.com/thongkvq/doffice-tro-ly-updates/releases/download/v0.18.0/D-Office-Tro-ly-0.18.0.zip",
   "notes": [
-    "Mở một văn bản chưa đọc trong tiện ích thì D-Office cũng ghi là đã đọc (chấm xanh tắt ở cả hai nơi).",
-    "Chạy ổn định nhiều ngày: mọi lệnh gọi D-Office có giới hạn thời gian, không mở trùng tab D-Office, tự dọn dữ liệu cũ, lỗi bất ngờ hiện trong Cài đặt."
+    "Cập nhật tự động chuyển sang update-dhcs.paroda.net (mạng công ty chặn GitHub). Từ bản này tiện ích không hỏi GitHub nữa."
   ],
-  "date": "2026-12-12",
-  "sha256": "b615d25dae0f9e0fe66fbade280fe582ce2dfe6986c73635e1c813be9332b98f",
-  "size": 690460
+  "date": "2026-12-13",
+  "sha256": "bc5d6a449dfa253e701836d8006e36a07e09ae79b4cba512528fc793edb3013d",
+  "size": 690964
 }
